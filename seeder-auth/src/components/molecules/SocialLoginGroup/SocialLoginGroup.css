@@ -1,0 +1,26 @@
+.social-group {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.social-button {
+    flex: 1;
+
+    height: 92px;
+
+    background: #171821;
+
+    border: 1px solid #2a2d37;
+
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    gap: 10px;
+
+    cursor: pointer;
+}

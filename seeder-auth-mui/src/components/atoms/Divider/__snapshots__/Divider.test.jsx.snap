@@ -1,0 +1,17 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Divider Component > should match the snapshot 1`] = `
+<div>
+  <div
+    aria-orientation="horizontal"
+    class="MuiDivider-root MuiDivider-fullWidth MuiDivider-withChildren divider css-1oljykh-MuiDivider-root"
+    role="separator"
+  >
+    <span
+      class="MuiDivider-wrapper css-1134oje-MuiDivider-wrapper"
+    >
+      Or
+    </span>
+  </div>
+</div>
+`;

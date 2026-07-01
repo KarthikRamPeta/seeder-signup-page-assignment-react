@@ -1,0 +1,24 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`AuthSidebar Component > should match the snapshot 1`] = `
+<div>
+  <aside
+    class="auth-sidebar"
+  >
+    <div
+      class="logo MuiBox-root css-0"
+    >
+      <img
+        alt="Seeder"
+        class="logo__image MuiBox-root css-0"
+        src="data:image/svg+xml,%3csvg%20width='32'%20height='32'%20viewBox='0%200%2032%2032'%20fill='none'%20xmlns='http://www.w3.org/2000/svg'%3e%3cpath%20d='M5%206C5%204.89543%205.89543%204%207%204H13C14.1046%204%2015%204.89543%2015%206V26C15%2027.1046%2014.1046%2028%2013%2028H7C5.89543%2028%205%2027.1046%205%2026V6Z'%20fill='%236C5CE7'/%3e%3cpath%20d='M17%2010C17%208.89543%2017.8954%208%2019%208H25C26.1046%208%2027%208.89543%2027%2010V22C27%2023.1046%2026.1046%2024%2025%2024H19C17.8954%2024%2017%2023.1046%2017%2022V10Z'%20fill='%238B7CF8'/%3e%3c/svg%3e"
+      />
+      <h4
+        class="MuiTypography-root MuiTypography-h4 logo__text css-f84ov1-MuiTypography-root"
+      >
+        Seeder
+      </h4>
+    </div>
+  </aside>
+</div>
+`;

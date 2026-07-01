@@ -1,0 +1,11 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Typography Component > should match the snapshot 1`] = `
+<div>
+  <h2
+    class="MuiTypography-root MuiTypography-h2 typography typography--h2 css-o2za6n-MuiTypography-root"
+  >
+    Snapshot Test
+  </h2>
+</div>
+`;

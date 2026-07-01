@@ -1,0 +1,8 @@
+.divider {
+    color: var(--text-secondary) !important;
+}
+
+.divider::before,
+.divider::after {
+    border-color: var(--border) !important;
+}

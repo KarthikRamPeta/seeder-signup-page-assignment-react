@@ -1,0 +1,12 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`LinkText Component > should match the snapshot 1`] = `
+<div>
+  <a
+    class="MuiTypography-root MuiTypography-inherit MuiLink-root MuiLink-underlineNone link-text css-18rqtra-MuiTypography-root-MuiLink-root"
+    href="/login"
+  >
+    Login
+  </a>
+</div>
+`;

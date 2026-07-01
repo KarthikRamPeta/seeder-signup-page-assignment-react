@@ -1,0 +1,16 @@
+:root {
+    --background: #0F1015;
+    --sidebar: #433D67;
+
+    --primary: #6C5CE7;
+    --primary-hover: #5B4BE3;
+
+    --text-primary: #FFFFFF;
+    --text-secondary: #9CA3AF;
+
+    --input-background: #171821;
+
+    --border: #2A2D37;
+
+    --error: #FF5252;
+}

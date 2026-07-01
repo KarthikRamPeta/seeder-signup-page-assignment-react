@@ -1,0 +1,14 @@
+.icon {
+    width: var(--icon-size);
+    height: var(--icon-size);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: var(--text-secondary);
+}
+
+.icon svg {
+    font-size: var(--icon-size);
+}

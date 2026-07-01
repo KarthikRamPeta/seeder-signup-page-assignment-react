@@ -1,0 +1,62 @@
+.signup-form {
+    width: 520px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 24px;
+}
+
+.signup-form__fields {
+    display: flex;
+    flex-direction: column;
+
+    gap: 18px;
+}
+
+.signup-form__footer {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.signup-success {
+    width: 520px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 20px;
+
+    text-align: center;
+
+    color: white;
+}
+
+.signup-success h2 {
+    font-size: 40px;
+}
+
+.signup-success p {
+    color: #9ca3af;
+    font-size: 16px;
+}
+
+.form-error {
+    display: block;
+
+    margin-top: 6px;
+    padding: 6px 10px;
+
+    border-radius: 6px;
+
+    background: rgba(255, 82, 82, 0.15);
+
+    border: 1px solid rgba(255, 82, 82, 0.4);
+
+    color: #ff6b6b;
+
+    font-size: 13px;
+    font-weight: 500;
+}

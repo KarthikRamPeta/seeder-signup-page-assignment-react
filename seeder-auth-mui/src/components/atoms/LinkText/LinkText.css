@@ -1,0 +1,23 @@
+.link-text {
+    color: var(--primary) !important;
+
+    font-weight: 500 !important;
+
+    text-decoration: none !important;
+
+    cursor: pointer;
+}
+
+.link-text:hover {
+    color: var(--primary-hover) !important;
+
+    text-decoration: none !important;
+}
+
+.link-text:visited {
+    color: var(--primary) !important;
+}
+
+.link-text:focus {
+    color: var(--primary-hover) !important;
+}

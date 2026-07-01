@@ -1,0 +1,28 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`AuthTemplate Component > should match the snapshot 1`] = `
+<div>
+  <main
+    class="auth-template"
+  >
+    <aside
+      class="auth-template__sidebar"
+    >
+      <div
+        data-testid="auth-sidebar"
+      >
+        Sidebar
+      </div>
+    </aside>
+    <section
+      class="auth-template__content"
+    >
+      <div
+        data-testid="signup-form"
+      >
+        Signup Form
+      </div>
+    </section>
+  </main>
+</div>
+`;

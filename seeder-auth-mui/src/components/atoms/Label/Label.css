@@ -1,0 +1,11 @@
+.label {
+    margin-bottom: 8px !important;
+
+    color: var(--text-primary) !important;
+
+    font-weight: 500 !important;
+}
+
+.label.Mui-focused {
+    color: var(--text-primary) !important;
+}

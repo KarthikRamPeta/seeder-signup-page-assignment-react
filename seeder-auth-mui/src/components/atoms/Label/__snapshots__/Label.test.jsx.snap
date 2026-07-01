@@ -1,0 +1,12 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`Label Component > should match the snapshot 1`] = `
+<div>
+  <label
+    class="MuiFormLabel-root MuiInputLabel-root MuiInputLabel-animated MuiFormLabel-colorPrimary MuiInputLabel-root MuiInputLabel-animated label css-1tkmop-MuiFormLabel-root-MuiInputLabel-root"
+    for="email"
+  >
+    Email Address
+  </label>
+</div>
+`;

@@ -1,0 +1,23 @@
+.logo {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+}
+
+.logo__image {
+    width: 24px;
+
+    height: 24px;
+
+    display: block;
+}
+
+.logo__text {
+    color: var(--text-primary) !important;
+
+    font-weight: 700 !important;
+
+    line-height: 1 !important;
+}

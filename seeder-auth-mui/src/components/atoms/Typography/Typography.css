@@ -1,0 +1,23 @@
+.typography {
+    margin: 0;
+}
+
+.typography--h1 {
+    font-weight: 700 !important;
+
+    color: var(--text-primary) !important;
+}
+
+.typography--h2 {
+    font-weight: 700 !important;
+
+    color: var(--text-primary) !important;
+}
+
+.typography--body {
+    color: var(--text-secondary) !important;
+}
+
+.typography--caption {
+    color: var(--text-secondary) !important;
+}

@@ -1,0 +1,35 @@
+.auth-template {
+    width: 100vw;
+    height: 100vh;
+
+    display: flex;
+}
+
+.auth-template__sidebar {
+    width: 50%;
+}
+
+.auth-template__content {
+    width: 50%;
+
+    background: #0f1015;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (max-width: 900px) {
+    .auth-template__sidebar {
+        display: none;
+    }
+
+    .auth-template__content {
+        width: 100%;
+    }
+
+    .signup-form {
+        width: 90%;
+        max-width: 520px;
+    }
+}

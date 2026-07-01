@@ -1,0 +1,31 @@
+.social-button {
+    flex: 1;
+
+    height: 90px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    background: #171821;
+
+    border: 1px solid #2a2d37;
+    border-radius: 10px;
+
+    cursor: pointer;
+}
+
+.social-button img {
+    width: 28px;
+    height: 28px;
+
+    object-fit: contain;
+}
+
+.social-button span {
+    color: white;
+    font-size: 14px;
+}

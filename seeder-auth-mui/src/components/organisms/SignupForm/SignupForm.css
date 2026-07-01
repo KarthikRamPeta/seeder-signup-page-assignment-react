@@ -1,0 +1,49 @@
+.signup-form {
+    width: 520px;
+}
+
+.signup-form__content {
+    display: flex;
+    flex-direction: column;
+
+    gap: 24px;
+}
+
+.signup-form__fields {
+    display: flex;
+    flex-direction: column;
+
+    gap: 18px;
+}
+
+.signup-form__footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 4px;
+}
+
+.signup-success {
+    width: 520px !important;
+
+    background: transparent !important;
+
+    box-shadow: none !important;
+
+    color: var(--text-primary) !important;
+}
+
+.signup-success__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 24px;
+
+    text-align: center;
+}
+
+.signup-success__icon {
+    font-size: 70px !important;
+}

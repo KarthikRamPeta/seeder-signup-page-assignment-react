@@ -1,0 +1,22 @@
+:root {
+    --bg-primary: #0f1017;
+    --bg-secondary: #13141d;
+    --bg-sidebar: #3b3560;
+
+    --primary: #6f5cf1;
+    --primary-hover: #5f4ae6;
+
+    --border: #2b2d3b;
+
+    --text-primary: #ffffff;
+    --text-secondary: #9ca3af;
+    --text-placeholder: #6b7280;
+
+    --input-bg: #1a1b26;
+
+    --radius-sm: 8px;
+    --radius-md: 12px;
+
+    --shadow:
+        0px 4px 16px rgba(0, 0, 0, 0.3);
+}

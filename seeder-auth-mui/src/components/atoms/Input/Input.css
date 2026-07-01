@@ -1,0 +1,50 @@
+.input .MuiOutlinedInput-root {
+    height: 56px;
+
+    background-color: var(--input-background);
+}
+
+.input .MuiOutlinedInput-notchedOutline {
+    border-color: var(--border) !important;
+}
+
+.input .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+    border-color: var(--primary) !important;
+}
+
+.input .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+    border-color: var(--primary) !important;
+    border-width: 2px;
+}
+
+.input .MuiOutlinedInput-root.Mui-error .MuiOutlinedInput-notchedOutline {
+    border-color: var(--error) !important;
+}
+
+.input .MuiOutlinedInput-root.Mui-disabled {
+    background-color: #23252F;
+}
+
+.input .MuiOutlinedInput-input {
+    color: var(--text-primary);
+
+    font-size: 16px;
+}
+
+.input .MuiOutlinedInput-input::placeholder {
+    color: var(--text-secondary);
+
+    opacity: 0.8;
+}
+
+.input .MuiInputAdornment-root {
+    color: var(--text-secondary);
+}
+
+.input .MuiFormHelperText-root {
+    margin-left: 0;
+
+    margin-top: 4px;
+
+    color: var(--error);
+}

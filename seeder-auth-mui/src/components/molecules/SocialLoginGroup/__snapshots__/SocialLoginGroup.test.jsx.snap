@@ -1,0 +1,58 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`SocialLoginGroup Component > should match the snapshot 1`] = `
+<div>
+  <div
+    class="social-login-group"
+  >
+    <button
+      class="MuiButtonBase-root social-button css-1i1o7bi-MuiButtonBase-root"
+      tabindex="0"
+      type="button"
+    >
+      <img
+        alt="Google"
+        class="social-button__icon"
+        src="[object Object]"
+      />
+      <p
+        class="MuiTypography-root MuiTypography-body2 social-button__label css-7ctihp-MuiTypography-root"
+      >
+        Google
+      </p>
+    </button>
+    <button
+      class="MuiButtonBase-root social-button css-1i1o7bi-MuiButtonBase-root"
+      tabindex="0"
+      type="button"
+    >
+      <img
+        alt="Stripe"
+        class="social-button__icon"
+        src="[object Object]"
+      />
+      <p
+        class="MuiTypography-root MuiTypography-body2 social-button__label css-7ctihp-MuiTypography-root"
+      >
+        Stripe
+      </p>
+    </button>
+    <button
+      class="MuiButtonBase-root social-button css-1i1o7bi-MuiButtonBase-root"
+      tabindex="0"
+      type="button"
+    >
+      <img
+        alt="Xero"
+        class="social-button__icon"
+        src="[object Object]"
+      />
+      <p
+        class="MuiTypography-root MuiTypography-body2 social-button__label css-7ctihp-MuiTypography-root"
+      >
+        Xero
+      </p>
+    </button>
+  </div>
+</div>
+`;

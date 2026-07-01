@@ -1,0 +1,38 @@
+.social-button {
+    flex: 1 !important;
+
+    height: 110px !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+
+    gap: 12px !important;
+
+    background-color: var(--input-background) !important;
+
+    border: 1px solid var(--border) !important;
+
+    border-radius: 8px !important;
+
+    transition: all 0.2s ease !important;
+}
+
+.social-button:hover {
+    background-color: #1B1C24 !important;
+
+    border-color: var(--primary) !important;
+}
+
+.social-button__icon {
+    width: 28px;
+
+    height: 28px;
+
+    object-fit: contain;
+}
+
+.social-button__label {
+    color: var(--text-primary) !important;
+}

@@ -1,0 +1,46 @@
+.auth-template {
+    display: flex;
+
+    width: 100vw;
+    height: 100vh;
+}
+
+.auth-template__sidebar {
+    width: 50%;
+}
+
+.auth-template__content {
+    width: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 0 64px;
+
+    background-color: var(--background);
+}
+
+/* Tablets */
+
+@media (max-width: 900px) {
+
+    .auth-template__sidebar {
+        display: none;
+    }
+
+    .auth-template__content {
+        width: 100%;
+
+        padding: 0 40px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .auth-template__content {
+        padding: 0 24px;
+    }
+}

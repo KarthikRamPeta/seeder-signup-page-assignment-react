@@ -1,0 +1,49 @@
+.input-wrapper {
+    width: 100%;
+    height: 56px;
+
+    display: flex;
+    align-items: center;
+
+    background: #171821;
+
+    border: 1px solid #282b36;
+
+    border-radius: 10px;
+
+    padding: 0 16px;
+
+    transition: all 0.2s ease;
+}
+
+.input-wrapper:focus-within {
+    border-color: #6c5ce7;
+}
+
+.input {
+    flex: 1;
+
+    background: transparent;
+    border: none;
+
+    color: white;
+
+    font-size: 16px;
+}
+
+.input::placeholder {
+    color: #777b8d;
+}
+
+.input:focus {
+    outline: none;
+}
+
+.input-icon {
+    color: #777b8d;
+
+    display: flex;
+    align-items: center;
+
+    margin-right: 12px;
+}
